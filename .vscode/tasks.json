@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build C Signal Engine (GCC)",
+      "type": "shell",
+      "command": "gcc",
+      "args": [
+        "-Wall",
+        "-Wextra",
+        "-std=c11",
+        "-g",
+        "${workspaceFolder}/src/signal_engine.c",
+        "${workspaceFolder}/src/main.c",
+        "-o",
+        "${workspaceFolder}/signal_engine"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "Run Python Signal Engine (Cross-Platform)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "${workspaceFolder}/src/signal_engine.py"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

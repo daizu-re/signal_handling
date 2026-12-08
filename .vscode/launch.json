@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run/Debug C Signal Engine (Linux/macOS/WSL)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/signal_engine",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "preLaunchTask": "Build C Signal Engine (GCC)"
+    },
+    {
+      "name": "Run/Debug Python Signal Engine (Windows/macOS/Linux)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/signal_engine.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
